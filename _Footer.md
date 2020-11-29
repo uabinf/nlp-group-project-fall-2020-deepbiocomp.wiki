@@ -1,1 +1,1 @@
-![UAB CAS](https://github.com/uabinf/nlp-group-project-fall-2020-deepbiocomp/blob/add-report-latex/report/Images/black-without-R-core-standard.png)
+![UAB CAS](https://www.uab.edu/toolkit/images/downloads/logos/core/color-with-R-core-centered.png)
